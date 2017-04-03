@@ -31,3 +31,5 @@
 -Possibly add undo button
 
 -Computer seems to mirror your moves
+
+-Minimizing the GUI removes all pieces from the board -> have to start new game
